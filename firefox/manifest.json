@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Proxy des bibliothèques UdeM",
-  "version": "1.2.4",
-  "description": "Active ou désactive en un clic le proxy des bibliothèques de l’Université de Montréal, dans Firefox seulement.",
+  "version": "1.2.5",
+  "description": "Active ou désactive en un clic le proxy des bibliothèques de l’Université de Montréal.",
   "browser_specific_settings": {
     "gecko": {
       "id": "studio@bib.umontreal.ca",
